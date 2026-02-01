@@ -1,0 +1,26 @@
+package NumericalQuestions;
+
+public class Example01 {
+
+	public static void main(String[] args) {
+		// palindome---->121---->121
+		int num = 121;
+		int temp=num;
+		
+		int r = 0;
+		while (num >0) {
+			int digit  = num % 10;
+			r = r * 10 + digit;
+			num = num / 10;
+
+		}
+		
+		if (temp == r) {
+
+			System.out.println("palindrome");
+		} else {
+			System.out.println("not a palindrome");
+		}
+
+	}
+}

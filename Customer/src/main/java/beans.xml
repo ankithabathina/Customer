@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="c" class="com.vcube.Customer.Customer">
+     <constructor-arg name="cid" value="101" />
+    
+   
+    </bean>
+     <bean id="c1" class="com.vcube.Customer.Customer">
+     <constructor-arg name="cid" value="101" /> 
+     <constructor-arg name="cname" value="priya" />pp
+     </bean>
+     <bean id="c2" class="com.vcube.Customer.Customer">
+     <constructor-arg name="cid" value="101" /> 
+     <constructor-arg name="cname" value="priya" />
+     <constructor-arg name="email" value="priya@gmail.com" />
+     </bean>
+     <bean id="c3" class="com.vcube.Customer.Customer">
+     <constructor-arg name="cid" value="101" /> 
+     <constructor-arg name="cname" value="priya" />
+     <constructor-arg name="email" value="priya@gmail.com" />
+     <constructor-arg name="phone" value="4567891235" />
+     </bean>
+     <bean id="c4" class="com.vcube.Customer.Customer">
+     <constructor-arg name="cid" value="101" /> 
+     <constructor-arg name="cname" value="priya" />
+     <constructor-arg name="email" value="priya@gmail.com" />
+     <constructor-arg name="phone" value="4567891235" />
+      <constructor-arg name="address" value="hyderabad" />
+     </bean>
+    
+
+</beans>
